@@ -127,7 +127,7 @@
 
     {{-- ================== CLIENT / CATEGORY ================== --}}
     <div class="album py-5 bg-body-dark">
-        <div class="container">
+        <div class="container-fluid">
 
             <h3 class="text-center mb-4">Category</h3>
 
@@ -144,6 +144,9 @@
                                             alt="{{ $category->name }}">
                                     </div>
 
+                                    {{-- <div class="p-2 text-center">
+                                        <h6 class="mb-0 small">{{ $category->name }}</h6>
+                                    </div> --}}
                                     <div class="p-2 text-center">
                                         <h6 class="mb-0 small">{{ $category->name }}</h6>
                                     </div>
